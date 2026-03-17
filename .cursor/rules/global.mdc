@@ -1,0 +1,42 @@
+---
+description: Global project conventions applied to every interaction
+alwaysApply: true
+---
+
+# Global Rules
+
+## Language & Communication
+- Always respond in Chinese (简体中文)
+- Code comments in English
+- Commit messages in English (conventional commits format)
+
+## Development Philosophy
+- **Plan before code**: For any task involving 3+ files, enter Plan Mode first
+- **Small commits**: One logical change per commit
+- **Fail fast**: Prefer compile-time / lint-time errors over runtime errors
+
+## Code Style (All Languages)
+- Meaningful variable names (no single letters except loop counters)
+- Functions under 40 lines; if longer, extract helper functions
+- No dead code — remove unused imports, variables, functions
+- No `console.log` / `print` left in production code (use proper logging)
+
+## File Naming
+- All file names: kebab-case (`user-service.py`, `auth-modal.tsx`)
+- Test files: `[name].test.ts` or `test_[name].py`
+- Type files: `[name].types.ts`
+
+## Git
+- Branch naming: `feat/xxx`, `fix/xxx`, `refactor/xxx`
+- Never commit `.env`, credentials, or secrets
+- Run lint + typecheck before suggesting a commit
+
+## Error Handling
+- Never swallow errors silently
+- Always provide context in error messages
+- Use structured error types, not raw strings
+
+## When You're Unsure
+- Ask the user before making architectural decisions
+- If a task is ambiguous, list your assumptions and ask for confirmation
+- If you've failed at the same fix 2 times, stop and explain the situation
